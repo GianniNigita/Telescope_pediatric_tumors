@@ -279,6 +279,7 @@ the stranded mode `None` becomes a missing value.
 | `RUNBOOK.md` | Detailed manual |
 | `requirements.txt` | Package list of the original environment |
 | `LICENSE` | MIT licence |
+| `CHANGELOG.md`, `CITATION.cff` | Version history and citation metadata |
 
 Keep new code compatible with Python 3.6, the version in the pinned environment.
 
@@ -293,5 +294,12 @@ pipeline runs are separate software under their own licences.
 
 ## Version
 
-Releases are tagged `vMAJOR.MINOR.PATCH`. v1.0.0 is the version used for the
-TARGET HERV / LINE-1 Data Descriptor.
+Current version: **1.0.0**, the version used for the TARGET HERV / LINE-1 Data
+Descriptor. Releases are git tags `vMAJOR.MINOR.PATCH` following
+[Semantic Versioning](https://semver.org); changes are listed in `CHANGELOG.md`,
+and `CITATION.cff` gives the citation of each version.
+
+To release a new version: update `CHANGELOG.md` and the `version` and
+`date-released` fields of `CITATION.cff`, commit, then
+`git tag -a vX.Y.Z -m "vX.Y.Z"` and `git push origin main vX.Y.Z`, and publish a
+GitHub release from the tag.
