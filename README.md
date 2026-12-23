@@ -1,4 +1,4 @@
-# telescope-profiling-pipeline
+# TE_in_pediatric_tumors
 
 Quantifies HERV and LINE-1 expression at individual loci from paired-end
 RNA-seq, with [Telescope](https://github.com/mlbendall/telescope), on any Slurm
@@ -90,8 +90,8 @@ Other file names can be set in the config (`herv_gtf`, `gtf`, `transcript`,
 You do this once per cluster, whichever way you run the pipeline.
 
 ```bash
-git clone https://github.com/fengsh27/telescope-profiling-pipeline.git
-cd telescope-profiling-pipeline
+git clone https://github.com/GianniNigita/TE_in_pediatric_tumors.git
+cd TE_in_pediatric_tumors
 mkdir -p ~/.config/telescope-pipeline
 cp skills/telescope/site.example.json ~/.config/telescope-pipeline/site.json
 ```
@@ -183,7 +183,7 @@ These are the main commands. [`RUNBOOK.md`](RUNBOOK.md) explains each step, its
 options and what to do when a job fails.
 
 ```bash
-REPO=/path/to/telescope-profiling-pipeline
+REPO=/path/to/TE_in_pediatric_tumors
 PROJ=/path/to/projects/MYPROJECT
 S=$REPO/skills/telescope/scripts
 

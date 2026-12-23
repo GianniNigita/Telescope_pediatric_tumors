@@ -31,8 +31,8 @@ would happen.
 ### 0.1 Get the code
 
 ```bash
-git clone https://github.com/fengsh27/telescope-profiling-pipeline.git
-cd telescope-profiling-pipeline
+git clone https://github.com/GianniNigita/TE_in_pediatric_tumors.git
+cd TE_in_pediatric_tumors
 ```
 
 Then describe your cluster once, in a file outside the repository:
@@ -135,7 +135,7 @@ step 2 = 12 cpu / 47G / 144 h with 4 samples at a time.
 
 ```bash
 cd $PROJ
-python /path/to/telescope-profiling-pipeline/skills/telescope/scripts/setup_env.py --config telescope.config.json
+python /path/to/TE_in_pediatric_tumors/skills/telescope/scripts/setup_env.py --config telescope.config.json
 ```
 
 Creates `telescope_profiling_pipeline` from `skills/telescope/environment.yml` if it does
@@ -148,7 +148,7 @@ If you create the env by hand instead, `export CC=gcc CXX=g++` first: some
 clusters export `CC=icc`, and an icc-built Telescope extension loads only with the
 Intel runtime preloaded.
 
-For the rest of this file, `S=/path/to/telescope-profiling-pipeline/skills/telescope/scripts`
+For the rest of this file, `S=/path/to/TE_in_pediatric_tumors/skills/telescope/scripts`
 and all commands run from `$PROJ`.
 
 ---

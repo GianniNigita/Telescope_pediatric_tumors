@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "Telescope_pediatric_tumors: locus-level HERV and LINE-1 quantification pipeline and TARGET analysis code"
+title: "TE_in_pediatric_tumors: locus-level HERV and LINE-1 quantification pipeline and TARGET analysis code"
 version: 1.0.0
 date-released: 2026-12-23
 license: MIT
-repository-code: "https://github.com/GianniNigita/Telescope_pediatric_tumors"
+repository-code: "https://github.com/GianniNigita/TE_in_pediatric_tumors"
 authors:
   - family-names: Distefano
     given-names: Rosario

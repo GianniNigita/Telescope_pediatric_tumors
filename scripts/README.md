@@ -5,8 +5,8 @@ in the manuscript. All eligible samples are analyzed (3,155 tumors at diagnosis)
 The analysis is run twice: on the full cohort, and on stranded libraries only (2,847 samples) as a check on
 library preparation.
 
-Read processing and Telescope quantification are in the processing pipeline repository
-(https://github.com/fengsh27/telescope-profiling-pipeline).
+Read processing and Telescope quantification are in `code/` and `skills/telescope/` of this repository,
+and merging of the per-sample counts in `merge/` (see the main `README.md`).
 
 ## Scripts
 
